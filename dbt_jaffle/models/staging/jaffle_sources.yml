@@ -1,0 +1,17 @@
+sources:
+  - name: jaffle_shop
+    database: jaffle-shop-504001  
+    schema: raw_jaffle_shop  
+    tables:
+      - name: raw_customers
+        description: 'list of unique customer'
+      - name: raw_items
+        description: 'list of unique items'
+      - name: raw_orders
+        description: 'list of unique orders'
+      - name: raw_products
+        description: 'list of unique products'
+      - name: raw_stores
+        description: 'list of unique stores'
+      - name: raw_supplies
+        description: 'list of unique supplies'
